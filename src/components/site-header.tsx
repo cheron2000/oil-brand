@@ -20,7 +20,7 @@ export function SiteHeader() {
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.map((link) => <Link href={link.href} key={link.href}>{link.label}</Link>)}
         </nav>
-        <a className="button button--small button--dark header-cta" href={siteConfig.whatsappHref} target="_blank" rel="noreferrer">Enquire now <span aria-hidden="true">↗</span></a>
+        <a className="button button--small button--dark header-cta" href={siteConfig.whatsappHref} target="_blank" rel="noreferrer">WhatsApp us <span aria-hidden="true">↗</span></a>
       </div>
       <nav className="mobile-nav container" aria-label="Mobile navigation">
         {links.map((link) => <Link href={link.href} key={link.href}>{link.label}</Link>)}
