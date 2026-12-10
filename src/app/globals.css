@@ -68,3 +68,6 @@ a{color:inherit;text-decoration:none} button,input,select,textarea{font:inherit}
 .direct-contact-card--light{background:#fffefa;border:1px solid var(--line)}
 .contact-page__grid--direct{grid-template-columns:.65fr 1.35fr}
 @media(max-width:680px){.enquiry-grid--direct,.contact-page__grid--direct{grid-template-columns:1fr}.direct-contact-card{padding:25px 20px}.contact-actions{gap:9px}.contact-actions .button{flex:1;min-width:135px}}
+
+.product-art--photo{background-size:cover;background-position:center;background-repeat:no-repeat}
+.product-art--photo:before,.product-art--photo:after{display:none}
