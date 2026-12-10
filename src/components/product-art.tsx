@@ -1,13 +1,2 @@
 import type { Product } from "@/lib/products";
-
-export function ProductArt({ product, large = false }: { product: Pick<Product, "name" | "colour">; large?: boolean }) {
-  return (
-    <div className={"product-art product-art--" + product.colour + (large ? " product-art--large" : "")} role="img" aria-label={product.name + " product illustration"}>
-      <span className="art-seed art-seed--one" /><span className="art-seed art-seed--two" /><span className="art-seed art-seed--three" />
-      <span className="oil-bottle"><span className="bottle-cap" /><span className="bottle-neck" /><span className="bottle-body">
-        <span className="bottle-label"><small>YOUR OIL BRAND</small><strong>{product.name}</strong></span>
-      </span></span>
-      <span className="art-caption">ILLUSTRATIVE PRODUCT VISUAL</span>
-    </div>
-  );
-}
+export function ProductArt({product,large=false}:{product:Pick<Product,"name"|"colour"|"images">;large?:boolean}){const image=product.images?.[0];return <div className={"product-art product-art--"+product.colour+(large?" product-art--large":"")+(image?" product-art--photo":"")} style={image?{backgroundImage:"url("+JSON.stringify(image.url).slice(1,-1)+")"}:undefined} role="img" aria-label={image?(image.alt||product.name):product.name+" product illustration"}>{!image?<><span className="art-seed art-seed--one"/><span className="art-seed art-seed--two"/><span className="art-seed art-seed--three"/><span className="oil-bottle"><span className="bottle-cap"/><span className="bottle-neck"/><span className="bottle-body"><span className="bottle-label"><small>YOUR OIL BRAND</small><strong>{product.name}</strong></span></span></span><span className="art-caption">ILLUSTRATIVE PRODUCT VISUAL</span></>:null}</div>;}
