@@ -5,7 +5,10 @@ export const runtime = "nodejs";
 
 type LeadPayload = { customer_name?:unknown; phone?:unknown; product_slug?:unknown; quantity?:unknown; locality?:unknown; message?:unknown; source?:unknown; website?:unknown };
 const clean = (value:unknown,max:number) => typeof value==="string" ? value.trim().slice(0,max) : "";
-const escapeHtml = (value:string) => value.replace(/[&<>"']/g,(ch)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch] ?? ch));
+const escapeHtml = (value:string) => {
+  const entities:Record<string,string> = {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"};
+  return value.replace(/[&<>"']/g,(ch)=>entities[ch] ?? ch);
+};
 
 export async function POST(request:Request) {
   let data:LeadPayload;
