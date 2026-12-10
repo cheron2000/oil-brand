@@ -1,40 +1,38 @@
 # Oil Brand Website
 
-Lead-generation website for an edible oil business based in Pune, Maharashtra.
+Product showcase and direct-contact website for an edible oil business based in Pune, Maharashtra.
 
 ## Product direction
-A product showcase and enquiry website. No cart, checkout, online payments, customer accounts or automated order processing. Visitors browse products, submit an enquiry, or contact the business by phone/WhatsApp. The business follows up manually.
+Visitors browse the product range and contact the business directly by phone or WhatsApp for pricing, pack sizes and availability. There is no cart, checkout, online payment, customer account, enquiry database or admin dashboard.
 
 ## Stack
 - Next.js 16 App Router, React 19 and TypeScript
 - Tailwind CSS 4 via PostCSS
-- Supabase Postgres for lead storage
-- Resend for email notifications
+- Direct `tel:` and WhatsApp links; no backend service required for enquiries
 
 ## Local setup
 1. Use Node.js 20.9 or later.
 2. Run `npm install`.
-3. Copy `.env.example` to `.env.local` and configure it.
-4. Apply `supabase/migrations/0001_create_leads.sql` to Supabase.
-5. Run `npm run dev`.
-6. Verify with `npm run typecheck`, `npm run lint` and `npm run build`.
+3. Copy `.env.example` to `.env.local` and set the site URL and contact numbers if needed.
+4. Run `npm run dev`.
+5. Verify with `npm run typecheck`, `npm run lint` and `npm run build`.
 
 ## Environment
-Set NEXT_PUBLIC_SITE_URL, NEXT_PUBLIC_BUSINESS_PHONE, NEXT_PUBLIC_BUSINESS_WHATSAPP, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, LEADS_NOTIFICATION_EMAIL and LEADS_FROM_EMAIL.
+- `NEXT_PUBLIC_SITE_URL`: canonical website URL
+- `NEXT_PUBLIC_BUSINESS_PHONE`: phone number without country code
+- `NEXT_PUBLIC_BUSINESS_WHATSAPP`: WhatsApp number with country code 91
 
-Keep database and email keys server-side only. Never use NEXT_PUBLIC_ with the Supabase service-role key.
+No Supabase, Resend, API secrets or database migrations are needed for the current direct-contact flow.
 
 ## Current business configuration
 - Temporary brand label: Your Oil Brand
 - Location: Pune, Maharashtra, India
-- Phone / WhatsApp: 8446391002
+- Phone / WhatsApp: 8446361002
 - Pack sizes: Custom
 - Products: Almond, safflower, sunflower and soybean oils
 - Prices: Not supplied; no prices are invented in the UI
 - FSSAI status: Not verified; no licence claim is made
 - Domain: Not purchased/configured
 
-## Not yet implemented
-The authenticated admin dashboard, admin CSV export, CAPTCHA/production rate limiting, verified street address and Google Business Profile details, real product photography, final brand name/domain/prices, and verified FSSAI/product-label information.
-
-The public enquiry form must not be treated as production-ready until Supabase and Resend are configured. Add production rate limiting and a CAPTCHA/Turnstile challenge before broad public launch.
+## Before launch
+Replace illustrative product visuals with real product photography, confirm the final brand name/domain/prices, and verify product-label and FSSAI information before publishing any claims.
