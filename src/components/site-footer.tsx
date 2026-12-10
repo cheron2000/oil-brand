@@ -21,7 +21,7 @@ export function SiteFooter() {
           <h2>Get in touch</h2>
           <a href={siteConfig.phoneHref}>{siteConfig.phoneDisplay}</a>
           <a href={siteConfig.whatsappHref} target="_blank" rel="noreferrer">WhatsApp us</a>
-          <a href="/contact">Send an enquiry</a>
+          <a href="/contact">Contact us</a>
           <span>{siteConfig.location}</span>
         </div>
       </div>
