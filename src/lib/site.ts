@@ -4,9 +4,9 @@ const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 const deploymentHost = process.env.VERCEL_URL;
 
 export const siteConfig = {
-  name: "Your Oil Brand",
-  shortName: "Oil Brand",
-  description: "Explore almond, safflower, sunflower and soybean oils from a local edible oil business in Pune, Maharashtra. Contact us for product details, pack sizes and availability.",
+  name: "Originals",
+  shortName: "Originals",
+  description: "Explore almond, safflower, sunflower and soybean oils from Originals, an edible oil brand based in Pune, Maharashtra. Contact us for product details, pack sizes and availability.",
   url: configuredSiteUrl || (deploymentHost ? `https://${deploymentHost}` : "https://example.com"),
   location: "Pune, Maharashtra, India",
   phoneDisplay: "8446361002",
