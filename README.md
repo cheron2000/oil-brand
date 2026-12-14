@@ -56,7 +56,7 @@ The SQL migration creates the catalogue tables, seeds the four existing products
 Never add the Supabase service-role key to a `NEXT_PUBLIC_*` variable or commit secrets to GitHub.
 
 ## Current business configuration
-- Temporary brand label: Your Oil Brand
+- Brand name: Originals
 - Location: Pune, Maharashtra, India
 - Phone / WhatsApp: 8446361002
 - Pack sizes: Custom until confirmed
