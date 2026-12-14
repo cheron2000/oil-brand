@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Originals brand symbol - Health, Tradition, Original">
+  <defs>
+    <!-- Original Brand: Deep Obsidian & Ivory-Gold -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1312"/>
+      <stop offset="100%" stop-color="#060807"/>
+    </linearGradient>
+    <linearGradient id="originalGold" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C6"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8A5E14"/>
+    </linearGradient>
+
+    <!-- Good Health: Vitality Emerald / Sage Green -->
+    <linearGradient id="healthGreen" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="55%" stop-color="#40916C"/>
+      <stop offset="100%" stop-color="#74C69D"/>
+    </linearGradient>
+
+    <!-- Old Tradition: Heritage Terracotta / Warm Bronze -->
+    <linearGradient id="traditionBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E08E45"/>
+      <stop offset="55%" stop-color="#B55D22"/>
+      <stop offset="100%" stop-color="#6E320C"/>
+    </linearGradient>
+
+    <!-- Pure Core: Radiant Gold -->
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9E6"/>
+      <stop offset="55%" stop-color="#E6B84D"/>
+      <stop offset="100%" stop-color="#9A6814"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Kinetic Triad-Wave / Rising Sunburst background -->
+  <path
+    d="M 256 14
+       C 340 14, 418 52, 468 122
+       C 432 140, 424 196, 456 238
+       C 496 290, 488 378, 430 432
+       C 386 410, 336 432, 314 476
+       C 242 506, 152 486, 98 424
+       C 124 382, 108 326, 66 300
+       C 14 268, 12 178, 66 122
+       C 112 142, 168 122, 192 78
+       C 208 48, 230 14, 256 14 Z"
+    fill="url(#bg)"
+    stroke="url(#originalGold)"
+    stroke-width="3.5"
+    stroke-opacity="0.65"
+  />
+
+  <!-- 1. ORIGINAL BRAND: Open "O" Horizon Ring (breaking convention / new origin) -->
+  <path
+    d="M 294 114
+       A 148 148 0 1 1 218 114"
+    fill="none"
+    stroke="url(#originalGold)"
+    stroke-width="13"
+    stroke-linecap="round"
+  />
+
+  <!-- True-North Meridian Axis (authenticity & precision) -->
+  <line
+    x1="256" y1="84"
+    x2="256" y2="428"
+    stroke="url(#originalGold)"
+    stroke-width="2.5"
+    stroke-opacity="0.45"
+    stroke-linecap="round"
+  />
+
+  <!-- 2. GOOD HEALTH: Botanical / Vitality Arc (Emerald-Sage Green) -->
+  <path
+    d="M 158 266
+       C 158 330, 202 374, 256 374
+       C 230 348, 212 316, 212 276
+       C 212 246, 224 220, 242 200
+       C 192 206, 158 232, 158 266 Z"
+    fill="url(#healthGreen)"
+  />
+
+  <!-- 3. OLD TRADITION: Heritage Vessel Arc (Terracotta-Bronze) -->
+  <path
+    d="M 354 266
+       C 354 330, 310 374, 256 374
+       C 282 348, 300 316, 300 276
+       C 300 246, 288 220, 270 200
+       C 320 206, 354 232, 354 266 Z"
+    fill="url(#traditionBronze)"
+  />
+
+  <!-- Subtle upper crown arc uniting Health & Tradition -->
+  <path
+    d="M 192 212
+       C 210 184, 232 172, 256 172
+       C 280 172, 302 184, 320 212
+       C 298 194, 278 188, 256 188
+       C 234 188, 214 194, 192 212 Z"
+    fill="url(#originalGold)"
+    fill-opacity="0.85"
+  />
+
+  <!-- 4. THE ORIGIN CORE: Suspended Golden Spark -->
+  <circle cx="256" cy="264" r="28" fill="url(#coreGlow)"/>
+</svg>
